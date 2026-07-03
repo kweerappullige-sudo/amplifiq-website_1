@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Amplifiq — Start a Conversation</title>
+<meta name="description" content="Book a strategy call with Amplifiq. Tell us about your business and growth goals — we'll respond within one business day.">
+<link rel="icon" type="image/png" href="assets/img/icon-color.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><img src="assets/img/logo-dark.png" alt="Amplifiq"></a>
+    <nav class="nav-desktop">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="approach.html">Our Approach</a>
+      <a href="contact.html" class="is-active">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="nav-mobile">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="approach.html">Our Approach</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Contact</p>
+      <h1>Let's talk about where growth is getting stuck.</h1>
+      <p class="lede">Tell us a little about your business. A member of our strategy team will review your enquiry and respond within one business day.</p>
+    </div>
+  </section>
+
+  <section class="section-border">
+    <div class="container">
+      <div style="display:grid; grid-template-columns: 1fr 1.3fr; gap: 4rem;" class="contact-grid">
+
+        <div>
+          <p class="eyebrow">Reach us directly</p>
+          <div style="margin-bottom:2rem;">
+            <h4 style="font-family:var(--mono); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--stone); margin-bottom:0.6rem;">Email</h4>
+            <a href="mailto:hello@amplifiq.consulting" style="font-family:var(--serif); font-size:1.3rem;">hello@amplifiq.consulting</a>
+          </div>
+          <div style="margin-bottom:2rem;">
+            <h4 style="font-family:var(--mono); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--stone); margin-bottom:0.6rem;">Studio</h4>
+            <p style="font-family:var(--serif); font-size:1.3rem; margin:0;">Colombo, Sri Lanka</p>
+          </div>
+          <div>
+            <h4 style="font-family:var(--mono); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--stone); margin-bottom:0.6rem;">Response Time</h4>
+            <p class="text-stone" style="margin:0;">Enquiries are reviewed by our strategy team within one business day.</p>
+          </div>
+
+          <div class="hero-wave waveform" data-bars="14" style="height:44px; margin-top:2.5rem;" aria-hidden="true"></div>
+        </div>
+
+        <form id="contact-form">
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" required placeholder="Jane Perera">
+            </div>
+            <div class="field">
+              <label for="email">Work email</label>
+              <input type="email" id="email" name="email" required placeholder="jane@company.com">
+            </div>
+            <div class="field">
+              <label for="company">Company</label>
+              <input type="text" id="company" name="company" placeholder="Company name">
+            </div>
+            <div class="field">
+              <label for="role">Your role</label>
+              <input type="text" id="role" name="role" placeholder="e.g. CEO, Marketing Manager">
+            </div>
+            <div class="field">
+              <label for="size">Company size</label>
+              <select id="size" name="size">
+                <option>1–10 employees</option>
+                <option>11–50 employees</option>
+                <option>51–200 employees</option>
+                <option>201–500 employees</option>
+                <option>500+ employees</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="interest">Interested in</label>
+              <select id="interest" name="interest">
+                <option>Enterprise Brand Growth & Marketing Transformation</option>
+                <option>Business Growth Consulting</option>
+                <option>Fractional CMO</option>
+                <option>Founder & Executive Brand Advisory</option>
+                <option>Virtual Marketing Department</option>
+                <option>Creative & Digital Studio</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="message">Tell us about your growth challenge</label>
+              <textarea id="message" name="message" placeholder="What's the biggest thing standing between your business and its next stage of growth?"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="margin-top:1.6rem;">Submit enquiry
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <p id="form-status" style="margin-top:1.2rem; font-size:0.92rem;"></p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <style>
+    @media (max-width: 880px){
+      .contact-grid{ grid-template-columns: 1fr !important; gap: 2.5rem !important; }
+    }
+  </style>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="logo"><img src="assets/img/logo-light.png" alt="Amplifiq"></a>
+        <p>A Growth, Brand & Marketing Transformation Consultancy helping organizations turn marketing into a strategic driver of business growth.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="approach.html">Our Approach</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Business Units</h4>
+        <a href="services.html">Enterprise Growth</a>
+        <a href="services.html">Fractional CMO</a>
+        <a href="services.html">Creative & Digital Studio</a>
+      </div>
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <span>hello@amplifiq.consulting</span>
+        <span>Colombo, Sri Lanka</span>
+        <a href="contact.html">Book a strategy call →</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Amplifiq Consulting (Pvt) Ltd. All rights reserved.</span>
+      <span>Strategy First. Growth Always.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
